@@ -3,3 +3,4 @@
 - Flipr
 - Better coin
 - Dice Coin
+- Die Coin (Dicoin, Dycoin, etc)
