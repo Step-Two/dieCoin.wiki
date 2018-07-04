@@ -2,3 +2,4 @@
 - FlipDie
 - Flipr
 - Better coin
+- Dice Coin
