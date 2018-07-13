@@ -5,4 +5,14 @@
 - Dice Coin
 - Die Coin (Dicoin, Dycoin, Diecoin, etc)
 - Randomachine
-- Itsacointhathasdiceinit 
+- Itsacointhathasdiceinit
+- DPU (Die Processing Unit)
+- Flippymajigger
+- Dicejigger
+- Dicekajigger
+- The Chaos Amulet
+- Cointastrophe
+- Pocket Dice
+- PokeDice
+- Macro Roller
+- D ∞
