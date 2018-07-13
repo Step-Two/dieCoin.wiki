@@ -5,3 +5,4 @@
 - Dice Coin
 - Die Coin (Dicoin, Dycoin, Diecoin, etc)
 - Randomachine
+-Itsacointhathasdiceinit 
