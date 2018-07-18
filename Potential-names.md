@@ -16,3 +16,5 @@
 - PokeDice
 - Macro Roller
 - D ∞
+- D&D Themed:
+   - Amulet of Dice Holding, coin +1
