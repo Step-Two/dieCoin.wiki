@@ -12,3 +12,7 @@ Round 1
 
 - On the PRD - is launch considered product in hand (customer) or finish of the kickstarter and start of the manufacturing?
 
+- Suggestions for companies that offer custom pcb services
+
+- After the PRD and quote, do you expect to bill for all communications? For instance, if we email you a list of general questions like the questions above, would you expect to bill for answering them?
+
