@@ -8,6 +8,8 @@ Round 1
 
 - Do we set up a warehouse or receiving point for shipments coming in from China? Any recommendations?
 
+- How is shipping handled from the factory to America?
+
 - What are the requirements and drawbacks to selling in countries other than the US. Is it generally recommended?
 
 - On the PRD - is launch considered product in hand (customer) or finish of the kickstarter and start of the manufacturing?
