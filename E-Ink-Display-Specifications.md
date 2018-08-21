@@ -2,7 +2,7 @@ BSG: "In the meantime, please give us a bit more specific details about what do 
 
 Reference: https://en.wikipedia.org/wiki/E_Ink#cite_note-68
 
-This is an example of an acceptable display (if the cost was low enough): https://shopkits.eink.com/product/1-1%CB%9D-round-epaper-display-et011tt2/
+This is an example of an acceptable display: https://shopkits.eink.com/product/1-1%CB%9D-round-epaper-display-et011tt2/
 
 Resolution: Any
 
