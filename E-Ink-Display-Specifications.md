@@ -1,33 +1,31 @@
 BSG: "In the meantime, please give us a bit more specific details about what do we need to source: dimensions, thickness, refresh rate (if matters) etc.... and desirable price range of the e-ink display."
 
-Size(inch):
+Reference: https://en.wikipedia.org/wiki/E_Ink#cite_note-68
 
-Resolution:
+This is an example of an acceptable display (if the cost was low enough): https://shopkits.eink.com/product/1-1%CB%9D-round-epaper-display-et011tt2/
 
-Aspect ratio:
+Resolution: Any
 
-Active area:
+Aspect ratio: Round
 
-Refresh rate:
+Largest dimensions: Range 30mm (active display diameter minimum 22mm) - 45mm (active display diameter minimum 37mm)
 
-Outline Dimensions(mm):
+Dpi: Any
 
-Dpi:
+E Ink Film: Any
 
-E Ink Film:
+Refresh Time: less than 500 ms
 
-Refresh Time:
+Backplane: Flexible preferred
 
-Backplane:
+Total Thickness: Below 1.2 mm, include at least one option below 1 mm
 
-Total Thickness:
+Total Weight: Any
 
-Total Weight:
+Grey Level: Any
 
-Grey Level:
+Front Light: None
 
-Front Light:
+Surface Treatment: Any
 
-Surface Treatment:
-
-Price range:
+Price range: Below $6
