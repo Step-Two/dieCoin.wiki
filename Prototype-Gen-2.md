@@ -1,0 +1,3 @@
+- One screen
+- Rechargeable battery
+- 
