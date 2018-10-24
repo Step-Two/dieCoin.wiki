@@ -1,1 +1,1 @@
-https://photos.app.goo.gl/vaQ54euJiv8t3FTo6
+View "dieCoin" album shared through google photos.
