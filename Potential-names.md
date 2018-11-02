@@ -18,3 +18,15 @@
 - D ∞
 - D&D Themed:
    - Amulet of Dice Holding, coin +1
+- Pocket Change
+- Magicoin
+- genCoin
+- Lokoin
+- dimedigit
+- dCoin
+- flipcoin
+- rollcoins
+- stonebones
+- irondigit
+- steeldigit
+- 
