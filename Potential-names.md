@@ -29,4 +29,12 @@
 - stonebones
 - irondigit
 - steeldigit
+- Flipezo
+- Fliperco
+- sDice
+- cDice
+- qDice
+- flipzi
+- TROcoin
+- dflip
 - 
