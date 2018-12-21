@@ -37,4 +37,7 @@
 - flipzi
 - TROcoin
 - dflip
-- 
+- The Many Worlds Device
+- The Everett Device
+- Opportunity Cost
+
