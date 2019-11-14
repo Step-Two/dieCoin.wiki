@@ -40,4 +40,10 @@
 - The Many Worlds Device
 - The Everett Device
 - Opportunity Cost
+- stics
+- statix
+- gamit
+- dicee
+
+
 
