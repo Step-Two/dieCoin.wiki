@@ -44,6 +44,15 @@
 - statix
 - gamit
 - dicee
-
+- Valent
+- xDy, XdY
+- D2
+- numus, numis
+- quantum entropy transducer
+- ouijdget (pronounced weejit)
+- dX, dN
+- d60 or d160 or d480, d1280 (sum of all the numbers)
+- d ching
+- coin
 
 
