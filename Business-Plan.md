@@ -4,6 +4,10 @@ Each team member is responsible for their appointed functions. This doesn't mean
 
 Eventually each function (these will change over time) could be evaluated and mapped to a specific amount of equity, which could then be the basis for a system of profit distribution based on equity held by each individual.
 
+About 20% of the equity should not be assigned to any of the current founders, so as to be available for any future employees, investors, etc.
+
+A debt financing plan should be instituted for startup costs pre-profit. Any money that is spent prior to the point of the first profit distribution will be reimbursed at a 2 to 1 ratio. That is, if someone has spent $2,000 prior to the first profit distribution, they will be entitled to $4,000 from the profit pool, in addition to any other allotted distribution amount.
+
 **Andy**
 - Electronics
 - Software
@@ -14,11 +18,11 @@ Eventually each function (these will change over time) could be evaluated and ma
 
 **Christof**
 - Interface Design
-- Exterior Design
-
-**Evan**
 - Website and Web Presence
-- Business Setup
+
+**Ted**
+- Exterior Design
+- Case and Hardware
 
 **Steve**
 - Production
@@ -26,4 +30,5 @@ Eventually each function (these will change over time) could be evaluated and ma
 
 **Christof & Steve**
 - Team Coordination/Oversight
+- Business Setup
 
